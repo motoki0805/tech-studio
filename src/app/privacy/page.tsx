@@ -14,7 +14,7 @@ export default function PrivacyPage() {
           プライバシーポリシー
         </h1>
         <p className="text-sm text-[#8c8279] mb-12">
-          最終更新日：{new Date().getFullYear()}年{new Date().getMonth() + 1}月{new Date().getDate()}日
+          最終更新日：2026年12月15日
         </p>
 
         <div className="space-y-10 text-[#5c534a] leading-relaxed">
@@ -73,7 +73,16 @@ export default function PrivacyPage() {
           </section>
 
           <section>
-            <h2 className="text-lg font-bold text-[#4a3f35] mb-3">7. プライバシーポリシーの変更</h2>
+            <h2 className="text-lg font-bold text-[#4a3f35] mb-3">7. アクセス解析について</h2>
+            <p>
+              本サイトでは、利用状況の把握と改善のため、Vercel Inc. が提供する <a href="https://vercel.com/docs/analytics/privacy-policy" target="_blank" rel="noopener noreferrer" className="text-[#b17a5c] underline">Vercel Web Analytics</a> を利用しています。
+              閲覧されたページ、参照元、おおよその地域、端末・OS・ブラウザの種類、閲覧日時などの情報が同社に送信されます。
+              これらは匿名の統計情報として扱われ、個人を特定する目的では使用しません。また、第三者Cookieは使用されません。
+            </p>
+          </section>
+
+          <section>
+            <h2 className="text-lg font-bold text-[#4a3f35] mb-3">8. プライバシーポリシーの変更</h2>
             <p>
               本ポリシーは、必要に応じて予告なく変更する場合があります。
               変更後のポリシーは本ページに掲載した時点で効力を生じるものとします。
@@ -81,7 +90,7 @@ export default function PrivacyPage() {
           </section>
 
           <section>
-            <h2 className="text-lg font-bold text-[#4a3f35] mb-3">8. お問い合わせ</h2>
+            <h2 className="text-lg font-bold text-[#4a3f35] mb-3">9. お問い合わせ</h2>
             <p>
               本ポリシーに関するお問い合わせは、
               <Link href="/#contact" className="text-[#b17a5c] underline">お問い合わせフォーム</Link>
