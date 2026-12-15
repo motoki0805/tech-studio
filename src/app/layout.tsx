@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Noto_Sans_JP, Geist, Geist_Mono } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import { MaintenanceTemplate } from "@/components/templates/MaintenanceTemplate";
 
@@ -76,6 +77,7 @@ export default function RootLayout({
         className={`${notoSansJp.variable} ${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         {isMaintenance ? <MaintenanceTemplate /> : children}
+        <Analytics />
       </body>
     </html>
   );
